@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="tabs">
+    <button id="applicationsTab" class="active">Applications</button>
+    <button id="referralsTab">Referrals</button>
+  </div>
+
+  <!-- Applications -->
+  <div id="applications" class="tab-content">
+    <input id="appCompany" placeholder="Company" />
+    <input id="appPosition" placeholder="Position" />
+    <input id="appDate" type="date" />
+    <select id="appStatus">
+      <option>Applied</option>
+      <option>Interview</option>
+      <option>Rejected</option>
+      <option>Offer</option>
+    </select>
+    <button id="saveApplication">Save Application</button>
+  </div>
+
+  <!-- Referrals -->
+  <div id="referrals" class="tab-content hidden">
+    <input id="refCompany" placeholder="Company" />
+    <input id="refPerson" placeholder="Person contacted" />
+    <input id="refDate" type="date" />
+    <select id="refStatus">
+      <option>Email sent</option>
+      <option>Referral received</option>
+      <option>No response</option>
+    </select>
+    <button id="saveReferral">Save Referral</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
